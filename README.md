@@ -54,15 +54,13 @@
 <h2 align="center">Connect with Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melani-uthpala">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="LinkedIn" height="42" width="42">
+  <a href="mailto:melanisamadhi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-</p>
-
-<p align="center">
-  <a href="mailto:melanisamadhi@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/melani-uthpala">LinkedIn</a> ·
-  <a href="https://github.com/melaniUthpala">GitHub</a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/melani-uthpala">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 </p>
 
 ---
@@ -76,7 +74,7 @@
 
 <h3 align="center">Mobile Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,expo,kotlin,androidstudio&perline=4" alt="React Native, Expo, Kotlin and Android Studio">
+  <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio&perline=3" alt="React Native, Kotlin and Android Studio">
   <br>
   <sub>React Native · Expo · Kotlin · Android Studio</sub>
 </p>
@@ -90,7 +88,7 @@
 
 <h3 align="center">Development, Deployment & Design Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva,vercel,netlify&perline=8" alt="Git, GitHub, VS Code, Postman, Figma, Canva, Vercel and Netlify">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&perline=7" alt="Git, GitHub, VS Code, Postman, Figma, Vercel and Netlify">
   <br>
   <sub>Git · GitHub · Visual Studio Code · Postman · Figma · Canva · Vercel · Netlify · Stripe · Sentry</sub>
 </p>
