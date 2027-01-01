@@ -76,8 +76,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio&perline=3" alt="React Native, Kotlin and Android Studio">
   <br>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo logo">
-  <br>
   <sub>React Native · Expo · Kotlin · Android Studio</sub>
 </p>
 
@@ -91,8 +89,6 @@
 <h3 align="center">Development, Deployment & Design Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&perline=7" alt="Git, GitHub, VS Code, Postman, Figma, Vercel and Netlify">
-  <br>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva logo">
   <br>
   <sub>Git · GitHub · Visual Studio Code · Postman · Figma · Canva · Vercel · Netlify · Stripe · Sentry</sub>
 </p>
