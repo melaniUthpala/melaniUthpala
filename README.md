@@ -74,7 +74,7 @@
 
 <h3 align="center">Mobile Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio&perline=3" alt="React Native, Kotlin and Android Studio">
+  <img src="https://skillicons.dev/icons?i=react,expo,kotlin,androidstudio&perline=4" alt="React Native, Expo, Kotlin and Android Studio">
   <br>
   <sub>React Native · Expo · Kotlin · Android Studio</sub>
 </p>
@@ -88,7 +88,7 @@
 
 <h3 align="center">Development, Deployment & Design Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&perline=7" alt="Git, GitHub, VS Code, Postman, Figma, Vercel and Netlify">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva,vercel,netlify&perline=8" alt="Git, GitHub, VS Code, Postman, Figma, Canva, Vercel and Netlify">
   <br>
   <sub>Git · GitHub · Visual Studio Code · Postman · Figma · Canva · Vercel · Netlify · Stripe · Sentry</sub>
 </p>
